@@ -1,0 +1,11 @@
+{
+  "name": "lead-import-throttle",
+  "version": "1.0.0",
+  "description": "Plan a lead import for Instantly or lemlist from their published API limits, and throttle calls to stay inside them.",
+  "type": "module",
+  "bin": { "lead-import-throttle": "bin/lead-import-throttle.js" },
+  "scripts": { "test": "node --test test/" },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "homepage": "https://www.onegtmlab.dev/tool-directory/compare/instantly-vs-lemlist"
+}
