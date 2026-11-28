@@ -1,0 +1,10 @@
+{
+  "name": "lead-import-throttle",
+  "description": "Node.js CLI and rate limiter: lead import calls, time and plan fit for Instantly and lemlist from their published API limits.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
